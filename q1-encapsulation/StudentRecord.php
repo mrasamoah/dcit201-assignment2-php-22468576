@@ -1,5 +1,6 @@
 
 <?php
+declare(strict_types=1);
 //Asamoah Kingsley Ofosu 22468576 question 1
 class StudentRecord
 {
